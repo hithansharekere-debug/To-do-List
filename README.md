@@ -2,7 +2,7 @@
 
 A simple and beginner-friendly To-Do List application built using **HTML**, **CSS**, and **JavaScript**. This project was created as part of my journey into web development to learn the fundamentals of building interactive web applications.
 
-## Features
+## Feature
 
 * Add new tasks
 * Mark tasks as completed
